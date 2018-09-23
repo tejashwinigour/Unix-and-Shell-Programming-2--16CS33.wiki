@@ -53,3 +53,4 @@ getfacl --access dir | setfacl -d -M- dir
 Copy the access ACL into the default ACL.
 
 OUTPUT-
+
